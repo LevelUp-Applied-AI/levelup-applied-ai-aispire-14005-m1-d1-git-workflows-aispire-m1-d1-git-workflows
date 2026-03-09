@@ -6,6 +6,7 @@ def greet(name):
     return f"Hello, {name}!"
 
 
-print(greet("Drill completed by Mousa"))
+print(greet("World"))
 
 # Add your drill completion note below this line:
+# Drill completed by Mousa
